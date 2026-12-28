@@ -18,7 +18,7 @@ pygments==2.21.0
     # via pytest
 pytest==9.1.1
     # via agent-loop-engineering-kit (pyproject.toml)
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via agent-loop-engineering-kit (pyproject.toml)
 referencing==0.37.0
     # via
